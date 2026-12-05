@@ -1,11 +1,12 @@
-# Deploys the site to Firebase Hosting (project bright-34c23) whenever main changes.
+# Deploys this OLD static site to Firebase Hosting (project bright-34c23).
+# MANUAL ONLY: bright-34c23's default Hosting site now serves bright-web (the live website + web app, from the
+# tyngzfgsf/Bright repo). Running this replaces the live site with the old one. It no longer runs on push to main;
+# run it from the Actions tab only if bright-web has moved to another Hosting site.
 # Requires a repository secret FIREBASE_SERVICE_ACCOUNT containing the JSON key of a
 # service account with the "Firebase Hosting Admin" role.
 name: Deploy to Firebase Hosting
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
