@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[79014,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js","/Bright-Site/_next/static/chunks/40qqrutnhg3pl.js"],"default"]
+3:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"ViewportBoundary"]
+9:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"MetadataBoundary"]
+a:I[79871,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"IconMark"]
+c:I[76701,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"default"]
+d:I[21037,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"default"]
+10:I[31713,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js","/Bright-Site/_next/static/chunks/0mxb1xd5-z_u7.js"],"default"]
+:HL["/Bright-Site/_next/static/chunks/1r3tbqjwjgrrt.css","style"]
+:HL["/Bright-Site/_next/static/chunks/2mmwt4qx-fvkv.css","style"]
+7:X
+f:X
+f:C
+0:{"buildId":"tat4rwPcwylQ7ssfWvJpD","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"terms"}],[["$","link","0",{"rel":"stylesheet","href":"/Bright-Site/_next/static/chunks/1r3tbqjwjgrrt.css","precedence":"next"}],["$","script","script-0",{"src":"/Bright-Site/_next/static/chunks/40qqrutnhg3pl.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f5f1","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e0e0c","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms of service · Bright"}],["$","meta","1",{"name":"description","content":"The terms for using Bright."}],["$","meta","2",{"property":"og:title","content":"Bright — Emergency scenario practice"}],["$","meta","3",{"property":"og:description","content":"Practice emergency scenarios with an AI patient."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Bright — Emergency scenario practice"}],["$","meta","7",{"name":"twitter:description","content":"Practice emergency scenarios with an AI patient."}],["$","link","8",{"rel":"icon","href":"/Bright-Site/icon.svg?icon.2681gykprgino.svg","sizes":"any","type":"image/svg+xml"}],["$","$La","9",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Bright-Site/_next/static/chunks/2mmwt4qx-fvkv.css","precedence":"next"}],["$","script","script-0",{"src":"/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},t=g('bright-theme'),l=g('bright-locale');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)d.classList.add('dark');if(l!=='en'&&(l==='ko'||navigator.language.toLowerCase().indexOf('ko')===0)){d.classList.add('booting');setTimeout(function(){d.classList.remove('booting')},2500)}})()"}}]}],["$","body",null,{"className":"antialiased","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","$L10",null,{}],[]]}]}]]}]]}],"isPartial":"$@11","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+5:null
+7:300
+13:true
+7:C
+12:0
+b:"$undefined"
+e:"$undefined"
+11:"$undefined"
+6:"$undefined"

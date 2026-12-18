@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[70138,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"ClientPageRoot"]
+3:I[31713,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js","/Bright-Site/_next/static/chunks/0mxb1xd5-z_u7.js"],"default"]
+6:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+b:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"ViewportBoundary"]
+c:I[18522,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"MetadataBoundary"]
+d:I[79871,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"IconMark"]
+f:I[76701,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"default"]
+10:I[21037,["/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js"],"default"]
+:HL["/Bright-Site/_next/static/chunks/2mmwt4qx-fvkv.css","style"]
+a:X
+0:{"buildId":"tat4rwPcwylQ7ssfWvJpD","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/Bright-Site/_next/static/chunks/0mxb1xd5-z_u7.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f5f1","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e0e0c","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bright — Practice the emergency before it’s real."}],["$","meta","1",{"name":"description","content":"Bright is an AI emergency scenario practice app for learners. Practice in your own words, then see what you got right and what you missed."}],["$","meta","2",{"property":"og:title","content":"Bright — Emergency scenario practice"}],["$","meta","3",{"property":"og:description","content":"Practice emergency scenarios with an AI patient."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Bright — Emergency scenario practice"}],["$","meta","7",{"name":"twitter:description","content":"Practice emergency scenarios with an AI patient."}],["$","link","8",{"rel":"icon","href":"/Bright-Site/icon.svg?icon.2681gykprgino.svg","sizes":"any","type":"image/svg+xml"}],["$","$Ld","9",{}]]}]}]}],null]}],"isPartial":"$@e","staleTime":"$a","varyParams":null},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Bright-Site/_next/static/chunks/2mmwt4qx-fvkv.css","precedence":"next"}],["$","script","script-0",{"src":"/Bright-Site/_next/static/chunks/10uw6lr12pgvb.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},t=g('bright-theme'),l=g('bright-locale');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)d.classList.add('dark');if(l!=='en'&&(l==='ko'||navigator.language.toLowerCase().indexOf('ko')===0)){d.classList.add('booting');setTimeout(function(){d.classList.remove('booting')},2500)}})()"}}]}],["$","body",null,{"className":"antialiased","children":["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}],"notFound":[["$","$L3",null,{}],[]]}]}]]}]]}],"isPartial":"$@11","staleTime":"$a","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+4:{}
+5:"$0:data:0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
+a:300
+13:true
+a:C
+12:0
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"
